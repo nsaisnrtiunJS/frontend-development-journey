@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+.out-bg{
+    background-color: #c942c9;
+    height: 400px;
+    width: 400px;
+}
+.out-bg > div{
+    background-color: #ff0084;
+    height: 300px;
+    width: 300px;
+    position: relative;
+    top: 50px;
+    left: 50px;
+}
+.out-bg > div > div{
+    background-color: yellow;
+height: 200px;
+width: 200px;
+position: absolute;
+top: 50px;
+left: 50px;
+border: 3px dotted black;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+p{
+    font-size: 3em;
+    margin: 0;
+    
+}
+    </style>
+</head>
+<body>
+    <div class="out-bg">
+        <div>
+            <div>
+                <p>Practice</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>CSS Positioning Exercise</title>
+  <style>
+    /* Write your code here */
+    *{
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body{
+      height: 1000px;
+      width: 100vw;
+    }
+    .blue-box{
+      background-color: blue;
+      height: 300px;
+      width: 500px;
+    }
+    div.blue-box{
+      position: relative;
+      top: 200px;
+      left: 200px;
+    }
+    .red-circle{
+      background-color: red;
+      height: 200px;
+      width: 200px;
+      position: absolute;
+      top: 150px;
+      left: 250px;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+
+<body>
+      <div class="blue-box">
+        <div class="red-circle">
+        </div>
+      </div>
+  
+
+</body>
+
+</html>
